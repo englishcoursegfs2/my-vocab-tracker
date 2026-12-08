@@ -1,4 +1,4 @@
-const CACHE='my-vocab-tracker-v3.0.1-'+self.registration.scope;
+const CACHE='my-vocab-tracker-v3.1.0-'+self.registration.scope;
 const SDK='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js';
 const FILES=['./','./index.html','./v3-learning.js','./accounts.js','./config.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
